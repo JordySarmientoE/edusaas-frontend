@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 28 126 214;
+  --color-secondary: 14 165 233;
+  color: #112031;
+  background-color: #f4f7fb;
+  font-family: "Avenir Next", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f6f9fc 0%, #edf4fb 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
